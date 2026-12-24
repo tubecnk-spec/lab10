@@ -1,7 +1,19 @@
 #include<iostream>
 using namespace std;
 
-//Write the function printO() here
+void printO(int N, int M){
+	if (N <= 0 || M <= 0){
+		cout << "Invalid input";
+		return;
+	}
+
+	for (int row = 0; row < N; row++){
+		for (int column = 0; column < M; column++){
+			cout << "O";
+		}
+		cout << "\n";
+	}
+}
 
 int main(){
 	
